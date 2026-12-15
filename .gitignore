@@ -1,0 +1,12 @@
+# Editor / OS noise
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Backups
+*.bak
+*.orig
+
+# Archives (not part of the tracked config)
+*.zip
