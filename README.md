@@ -2,11 +2,12 @@
 
 ## Introduction
 
-Personal dotfiles, containing Git configuration for a
+Personal dotfiles, containing Git and minimal Neovim configurations for a
 clean Linux installation or Linux-based dev container. `setup.sh` links
-`config/git` to `$XDG_CONFIG_HOME/git` (default `~/.config/git`) without
-network access, and never overwrites existing files silently — anything in the
-way is backed up to `~/.dotfiles-backup/<timestamp>/` first.
+`config/git` and `config/nvim` to `$XDG_CONFIG_HOME/{git,nvim}` (default
+`~/.config/{git,nvim}`) without network access, and never overwrites existing
+files silently — anything in the way is backed up to
+`~/.dotfiles-backup/<timestamp>/` first.
 
 ## Usage
 

@@ -26,6 +26,7 @@ DRY_RUN=0
 # Managed entries: "<source relative to repo>|<dest relative to $DEST_ROOT>"
 MAPPINGS=(
   "config/git|git"
+  "config/nvim|nvim"
 )
 
 log()  { printf '  %s\n' "$*"; }
@@ -108,6 +109,7 @@ init() {
   echo "Initializing dotfiles from $REPO_DIR"
   [ -d "$CONFIG_SRC" ] || { echo "error: $CONFIG_SRC not found" >&2; exit 1; }
   command -v git >/dev/null 2>&1 || warn "git not found in PATH; config will be linked, install git to use it"
+  command -v nvim >/dev/null 2>&1 || warn "nvim not found in PATH; config will be linked, install neovim to use it"
   if [ "$DRY_RUN" -eq 0 ]; then
     mkdir -p -- "$DEST_ROOT"
   fi
