@@ -1,0 +1,45 @@
+[color]
+	ui = auto
+[column]
+	ui = auto
+[init]
+	defaultBranch = main
+[branch]
+	sort = -committerdate
+[tag]
+	sort = version:refname
+[diff]
+	algorithm = histogram
+	colorMoved = plain
+	mnemonicPrefix = true
+	renames = true
+[push]
+	default = simple
+	autoSetupRemote = true
+	followTags = true
+[pull]
+	rebase = true
+[fetch]
+	prune = true
+	pruneTags = true
+	all = true
+[log]
+	date = iso
+[commit]
+	verbose = true
+[rerere]
+	enabled = true
+	autoupdate = true
+[rebase]
+	autoSquash = true
+	autoStash = true
+	updateRefs = true
+[merge]
+	conflictstyle = zdiff3
+
+# Per-directory identities. Uncomment and adjust the paths, and make sure the
+# matching fragment has a real email address:
+# [includeIf "gitdir:~/work/"]
+# 	path = ~/.config/git/eom
+# [includeIf "gitdir:~/oss/"]
+# 	path = ~/.config/git/github
